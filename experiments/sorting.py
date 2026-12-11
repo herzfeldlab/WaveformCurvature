@@ -55,7 +55,7 @@ def far_from(x, events, zone):
 
 
 class Curator:
-    """Wraps a detector. mode: "none", "wc", or "amp" (amplitude control)."""
+    """Wraps a detector. mode: "none" or "wc"."""
 
     def __init__(self, detect_spikes, mode, std_thr, q=None, n_bins=3, zone=30):
         self.detect, self.mode, self.std_thr = detect_spikes, mode, std_thr
@@ -112,10 +112,6 @@ class Curator:
                 scores[members],
                 matched if len(matched) >= MIN_NULL else null, self.q)
 
-        if self.mode == "amp":
-            k = selected.sum()
-            selected = np.zeros(len(t), bool)
-            selected[np.argsort(-amp, kind="stable")[:k]] = True
         return selected
 
 
