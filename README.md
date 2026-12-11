@@ -68,7 +68,7 @@ keep, scores, threshold = calibrate_and_filter(
 
 ### Experiments & tests
 
-> *UNDER CONSTRUCTION*: Evaluation scripts for SpikeForest recordings can be found in `experiments/README.md`.
+> Evaluation scripts for SpikeForest recordings can be found in `experiments/README.md`.
 
 <p align="center">
   <img src="./assets/exp-1.png" alt="Experiment Results" width="650">
